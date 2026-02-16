@@ -1,0 +1,30 @@
+baseURL = "https://yourdomain.com/"  # 换成你自己的域名
+languageCode = "zh-cn"
+title = "自由之声"
+theme = ""
+
+[params]
+  description = "追求真相，捍卫自由"
+  author = "匿名编辑"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[menu]
+  [[menu.main]]
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "文章"
+    url = "/posts/"
+    weight = 2
+  [[menu.main]]
+    name = "关于"
+    url = "/about/"
+    weight = 3
